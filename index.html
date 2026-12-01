@@ -49,7 +49,8 @@ section{padding:clamp(38px,6vw,64px) 0;border-top:1px solid var(--line)}
 .demos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
 .demo{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.18s}
 .demo:hover{border-color:var(--green);transform:translateY(-2px)}
-.demo .thumb{height:130px;display:grid;place-items:center;font-family:var(--serif);font-size:34px;color:rgba(255,255,255,.9)}
+.demo .thumb{height:130px;display:grid;place-items:center;font-family:var(--serif);font-size:34px;color:rgba(255,255,255,.9);overflow:hidden}
+.demo .thumb img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
 .demo .t1{background:linear-gradient(150deg,#dcc4b7,#a3566b)}
 .demo .t2{background:linear-gradient(160deg,#2f6b58,#183832)}
 .demo .body{padding:18px 20px}
@@ -120,10 +121,10 @@ footer a{color:#e6ece8}
     <p class="lead">São páginas-conceito: não são os sites oficiais dos negócios, não representam as empresas e não têm conteúdo aprovado por eles. Servem para mostrar o formato do trabalho.</p>
     <div class="demos">
       <a class="demo" href="larissa/index.html">
-        <div class="thumb t1">L</div>
+        <div class="thumb"><img src="larissa/img/nov11.jpg" alt="Cabelo cacheado finalizado, foto publicada no perfil @larissacachos"></div>
         <div class="body">
           <h3>Studio Larissa Cachos</h3>
-          <p>Cabelos cacheados · Parque Mambucaba, Angra dos Reis. Serviços, avaliações, horário e agendamento direto no WhatsApp.</p>
+          <p>Método LariCach, teste de mecha, gloss express, transição, cor e corte · Parque Mambucaba, Angra dos Reis. Feita com os serviços e as fotos que ela mesma publica.</p>
           <span class="tag">Página-conceito</span>
         </div>
       </a>
