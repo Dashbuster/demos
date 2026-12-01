@@ -308,27 +308,27 @@ footer a{color:var(--foam);text-decoration-thickness:1px;text-underline-offset:3
     <div class="wrap">
       <div class="audit">
         <h3>O que encontrei no ar, hoje, no site de vocês</h3>
-        <p style="margin:0 0 6px">Abri o sottomare.com.br num Chrome normal, esperei a página carregar inteira e medi cada imagem. Nada aqui é opinião: são coisas que aparecem na tela de quem visita.</p>
+        <p style="margin:0 0 6px">Abri o sottomare.com.br em Chrome normal, esperei carregar por inteiro e medi cada imagem, cada tag do <code>&lt;head&gt;</code> e cada requisição. O que está abaixo sobreviveu a essa checagem — e uma coisa que eu tinha anotado <b>não</b> sobreviveu, então saiu da lista: <b>as imagens do site aparecem todas</b>. O problema é outro, e é mais embaixo.</p>
         <div class="before">
+          <figure>
+            <img src="img/prova-card.jpg" alt="Simulação do card de link do WhatsApp mostrando sottomare.com.br sem imagem e com o título Mergulho em Angra, ao lado da lista de dez metadados ausentes">
+            <figcaption><b>O defeito que custa dinheiro</b>É o que chega quando um aluno de vocês manda o link do site no WhatsApp. Reproduzi o card com os metadados que o site realmente entrega.</figcaption>
+          </figure>
           <figure>
             <img src="img/antes-capa.jpg" alt="Capa do site sottomare.com.br mostrando uma tartaruga-marinha com um mergulhador, imagem gerada por inteligência artificial">
             <figcaption><b>A primeira coisa que o visitante vê</b>Tartaruga com mergulhador fundido no casco. O arquivo no servidor se chama <code>ChatGPT-Image-12-de-jun.-de-2025-…png</code>.</figcaption>
           </figure>
-          <figure>
-            <img src="img/antes-servicos.jpg" alt="Linha de serviços do site sottomare.com.br com três ícones ausentes, aparecendo como espaço em branco">
-            <figcaption><b>Linha de serviços</b>Só o ícone do meio carregou. Batismo, Mergulho Credenciado e Viagens ficam com o espaço vazio.</figcaption>
-          </figure>
         </div>
         <ul>
-          <li><b>Cinco imagens não carregam</b> — três ícones da linha de serviços (cada um deixa um buraco de 50×50) e as duas fotos grandes dos blocos de batismo e de curso (buracos de 560×420 e 600×462). O endereço delas no HTML ainda é <code>http://sottomare.local/wp-content/uploads/…</code>: nome de computador local, sobra de migração. No painel do WordPress vocês veem as fotos normalmente, porque lá o caminho antigo ainda funciona. É por isso que ninguém percebeu.</li>
-          <li><b>A capa do site é imagem de IA.</b> O fundo do primeiro bloco é o arquivo <code>ChatGPT-Image-12-de-jun.-de-2025-…png</code>, e os avatares ao lado dos depoimentos da Fernanda e da Ana Carolina também. Vocês têm foto real de arraiá, golfinho e lula no Instagram — material melhor que qualquer ilustração.</li>
-          <li><b>O site pede o Font Awesome com assinatura inválida.</b> O navegador bloqueia o arquivo e registra erro no console. Todo ícone que dependa dele simplesmente não aparece.</li>
-          <li><b>A home não tem &lt;h1&gt;.</b> O título "Descubra o mundo submerso…" sai como <code>&lt;h2&gt;</code>, e o Google lê zero títulos principais. O nome da aba é "Mergulho em Angra" — sem "Sotto Mare".</li>
-          <li><b>Sem meta description e sem imagem de compartilhamento.</b> É por isso que, quando alguém repassa o link de vocês no WhatsApp, ele chega sem foto e sem texto.</li>
-          <li><b>Os ícones de WhatsApp, Instagram, Facebook e TripAdvisor vêm de um CDN de terceiros</b> (<code>cdn.jsdelivr.net</code>). Se o caminho lá mudar, os botões somem do seu rodapé.</li>
+          <li><b>O link de vocês chega sem foto e sem texto.</b> Zero das dez tags que mandam isso: sem <code>og:image</code>, sem <code>og:description</code>, sem <code>og:title</code>, sem <code>twitter:card</code>, sem <code>meta description</code>. E um centro de mergulho vende por link repassado no WhatsApp — o card cinza com "Mergulho em Angra" é a vitrine do negócio hoje. Esse é o defeito que dá de mostrar na tela em dez segundos.</li>
+          <li><b>A capa do site é imagem gerada por IA.</b> O fundo do primeiro bloco é o arquivo <code>ChatGPT-Image-12-de-jun.-de-2025-…png</code>, e os avatares ao lado dos depoimentos da Fernanda e da Ana Carolina também são IA. Vocês têm foto real de arraiá, golfinho e lula no Instagram — material melhor que qualquer ilustração.</li>
+          <li><b>A home não tem &lt;h1&gt;.</b> O título "Descubra o mundo submerso…" sai como <code>&lt;h2&gt;</code>. E não existe nenhum bloco de dados estruturados (<code>JSON-LD</code>), que é o que faz o Google montar aquele painel com nota, telefone e preço ao lado do resultado.</li>
+          <li><b>O endereço das 7 imagens aponta para um computador.</b> O <code>src</code> de todas elas é <code>http://sottomare.local/wp-content/uploads/…</code> — nome de máquina local, sobra de migração. <b>Elas aparecem</b>, porque o WordPress também escreve um <code>srcset</code> com o domínio certo e o navegador usa esse. Mas isso é sorte, não configuração: se o <code>srcset</code> cair num plugin de performance, se faltar um tamanho na lista, ou se qualquer coisa ler só o <code>src</code> (e-mail de divulgação, RSS, importadores, alguns robôs de busca), as sete somem de uma vez. Consertar leva dois minutos e evita o susto.</li>
+          <li><b>O site pede o Font Awesome com assinatura inválida.</b> O navegador bloqueia o arquivo e registra erro no console. Todo ícone que dependa dele não aparece.</li>
+          <li><b>Os ícones de WhatsApp, Instagram, Facebook e TripAdvisor vêm de um CDN de terceiros</b> (<code>cdn.jsdelivr.net</code>). Se o caminho lá mudar, os botões somem do rodapé.</li>
           <li><b>O rodapé diz "© 2000".</b> Pequeno, mas 26 anos de operação é argumento — vale escrever "desde 2000".</li>
         </ul>
-        <p>Nada disso é crítica ao trabalho de vocês: é o que sobra de uma migração de WordPress feita às pressas. São correções pontuais, e eu faço todas no site que já existe — sem trocar de plataforma e sem perder o que está bom.</p>
+        <p>Nada aqui é crítica ao trabalho de vocês: é o que sobra de uma migração de WordPress feita às pressas. As correções são pontuais, feitas no site que já existe — sem trocar de plataforma, sem perder o que está bom, e sem mexer no que os alunos já conhecem.</p>
       </div>
     </div>
   </section>
