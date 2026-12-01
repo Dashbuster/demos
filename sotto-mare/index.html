@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sotto Mare — Mergulho em Angra dos Reis | proposta de página (não é o site oficial)</title>
+<meta name="description" content="Proposta de página para a Sotto Mare, dive center RAID e SSI em Ponta Leste, Angra dos Reis: batismo R$ 420 com fotos, curso R$ 2.400, mergulho credenciado em naufrágio e viagens. Fotos reais do @sottomare_mergulho.">
+<meta name="robots" content="noindex,follow">
+<meta property="og:title" content="Sotto Mare — Mergulho em Angra dos Reis">
+<meta property="og:description" content="Batismo com fotos inclusas, curso do básico ao Dive Master e saídas para naufrágios. Dive Center RAID, desde 2000.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2307222f'/><text x='16' y='23' font-size='16' font-family='Georgia' text-anchor='middle' fill='%234fd0e0'>S</text></svg>">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScubaDiveCenter","name":"Sotto Mare - Centro de Mergulho","description":"Dive center RAID e SSI em Ponta Leste, Angra dos Reis: batismo de mergulho, cursos do básico ao Dive Master, mergulho credenciado em naufrágios e viagens.","telephone":"+55 24 99221-6860","email":"contato@sottomare.com.br","address":{"@type":"PostalAddress","streetAddress":"Avenida Antônio Bertholdo da Silva Jordão, 6630","addressLocality":"Ponta Leste, Angra dos Reis","addressRegion":"RJ","postalCode":"23916-790","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"42"},"foundingDate":"2000","sameAs":["https://www.instagram.com/sottomare_mergulho/","https://www.facebook.com/sottomare"],"makesOffer":[{"@type":"Offer","name":"Batismo de mergulho com fotos inclusas","price":"420","priceCurrency":"BRL"},{"@type":"Offer","name":"Curso de mergulho — certificação básica ao Dive Master","price":"2400","priceCurrency":"BRL"},{"@type":"Offer","name":"Mergulho credenciado em naufrágios e recifes"},{"@type":"Offer","name":"Viagens de mergulho"}]}
+</script>
+<style>
+:root{
+  --deep:#07222f;--deep2:#0b2f40;--aqua:#4fd0e0;--aqua-d:#2ba8ba;--foam:#eaf6f8;
+  --sand:#f4efe6;--ink:#0d1b22;--mut:#5c7079;--line:rgba(13,27,34,.14);
+  --serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--foam);color:var(--ink);font-family:var(--sans);line-height:1.66;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.018em;margin:0}
+h1{font-size:clamp(38px,8vw,72px);line-height:1}
+h2{font-size:clamp(26px,4.8vw,42px);line-height:1.08}
+h3{font-size:19px}
+.kick{font:700 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--aqua-d)}
+.italic{font-family:var(--serif);font-style:italic;font-weight:400}
+.lead{font-size:clamp(15.5px,2.1vw,19px);color:var(--mut);max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--aqua-d);color:#fff;
+ text-decoration:none;padding:14px 24px;border-radius:99px;font-weight:700;font-size:15px;border:0;transition:.18s}
+.btn:hover{background:#1f8b99;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.btn.ghost:hover{background:rgba(255,255,255,.14)}
+.btn.sm{padding:10px 16px;font-size:13.5px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(7,34,47,.93);backdrop-filter:blur(10px);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.brand{font-family:var(--serif);font-size:19px;font-weight:700;white-space:nowrap}
+.brand i{color:var(--aqua);font-style:normal}
+.nlinks{display:flex;gap:22px;font-size:14px}
+.nlinks a{text-decoration:none;opacity:.82}.nlinks a:hover{opacity:1}
+
+.hero{position:relative;background:var(--deep);color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(7,34,47,.95) 0%,rgba(7,34,47,.78) 44%,rgba(7,34,47,.3) 100%)}
+.hero-in{position:relative;z-index:2;padding:clamp(56px,11vw,128px) 0 clamp(48px,8vw,92px);max-width:640px}
+.hero .kick{display:block;margin-bottom:16px;color:var(--aqua)}
+.hero .lead{color:rgba(234,246,248,.88)}
+.stars{display:flex;align-items:center;gap:10px;margin:20px 0 4px;font-weight:700;font-size:15px}
+.stars s{color:var(--aqua);text-decoration:none;letter-spacing:2.5px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.credit{position:absolute;bottom:12px;right:14px;z-index:3;background:rgba(7,34,47,.8);color:#fff;font-size:10.5px;padding:6px 10px;border-radius:8px;letter-spacing:.03em}
+
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.fact{background:var(--foam);padding:20px 16px}
+.fact b{display:block;font-family:var(--serif);font-size:21px;margin-bottom:3px;color:var(--deep)}
+.fact span{font-size:12.5px;color:var(--mut)}
+
+section{padding:clamp(46px,7vw,84px) 0;border-top:1px solid var(--line)}
+.sec-head{max-width:680px;margin-bottom:28px}
+.sec-head p{color:var(--mut);font-size:15.5px;margin:12px 0 0}
+
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;transition:.18s}
+.card:hover{border-color:var(--aqua-d);transform:translateY(-2px)}
+.card.dark{background:var(--deep);color:#fff;border-color:var(--deep)}
+.card.dark .desc,.card.dark .price em{color:rgba(234,246,248,.76)}
+.card.dark .kick{color:var(--aqua)}
+.card h3{font-size:clamp(21px,3vw,27px);margin:8px 0 10px}
+.card .desc{font-size:14.5px;color:var(--mut);margin:0 0 16px}
+.price{margin-top:auto;display:flex;align-items:baseline;gap:9px;font-family:var(--serif);color:var(--aqua-d);font-weight:700;font-size:29px}
+.card.dark .price{color:var(--aqua)}
+.price em{font-style:normal;font-family:var(--sans);font-size:12.5px;font-weight:500;color:var(--mut)}
+ul.dots{list-style:none;padding:0;margin:0 0 16px}
+ul.dots li{padding:7px 0 7px 22px;position:relative;font-size:14px;border-bottom:1px dashed var(--line)}
+ul.dots li:last-child{border:0}
+ul.dots li:before{content:"";position:absolute;left:2px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--aqua-d)}
+.card.dark ul.dots li{border-color:rgba(234,246,248,.14)}
+.card.dark ul.dots li:before{background:var(--aqua)}
+
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:26px}
+.gal figure{margin:0;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:9/14;background:#0b2f40}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;inset:auto 9px 9px 9px;background:rgba(7,34,47,.84);color:#fff;font-size:10.5px;padding:7px 10px;border-radius:9px;text-align:center;letter-spacing:.02em}
+
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.q{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;font-size:14.5px}
+.q p{margin:0 0 12px;font-family:var(--serif);font-style:italic;color:var(--deep)}
+.q cite{font-style:normal;font-size:12px;color:var(--mut);letter-spacing:.04em}
+.q .src{display:block;margin-top:8px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--aqua-d);font-weight:700}
+
+.audit{background:var(--sand);border-radius:20px;padding:clamp(24px,4vw,38px);margin-top:26px;border:1px solid var(--line)}
+.audit h3{font-size:22px;margin-bottom:14px;color:var(--deep)}
+.audit ul{list-style:none;padding:0;margin:0}
+.audit li{padding:12px 0 12px 30px;position:relative;font-size:14.5px;border-bottom:1px solid var(--line)}
+.audit li:last-child{border:0}
+.audit li:before{content:"!";position:absolute;left:0;top:12px;width:19px;height:19px;border-radius:50%;background:var(--deep);color:var(--aqua);font-weight:700;font-size:12px;display:grid;place-items:center}
+.audit code{background:rgba(7,34,47,.08);padding:2px 6px;border-radius:5px;font-size:12.5px;word-break:break-all}
+.audit p{font-size:14px;color:var(--mut);margin:14px 0 0}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,50px);align-items:center}
+ul.check{list-style:none;padding:0;margin:14px 0 0}
+ul.check li{padding:9px 0 9px 28px;position:relative;font-size:15px;border-bottom:1px solid var(--line)}
+ul.check li:before{content:"✓";position:absolute;left:0;top:9px;width:19px;height:19px;border-radius:50%;background:var(--aqua-d);color:#fff;font-weight:700;font-size:11px;display:grid;place-items:center}
+
+.ages{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.tag{border:1px solid var(--line);border-radius:99px;padding:7px 14px;font-size:12.5px;background:#fff;font-weight:600;color:var(--deep)}
+
+footer{background:var(--deep);color:var(--foam);padding:clamp(38px,5.5vw,60px) 0 26px;font-size:14px}
+footer h3{color:#fff;font-size:22px;margin-bottom:9px}
+footer a{color:var(--foam);text-decoration-thickness:1px;text-underline-offset:3px}
+.fmap{margin-top:20px;border-radius:14px;overflow:hidden;border:1px solid rgba(234,246,248,.22);background:#0b2f40}
+.fmap iframe{width:100%;height:210px;border:0;display:block}
+.legal{margin-top:26px;padding-top:16px;border-top:1px solid rgba(234,246,248,.18);font-size:11.5px;opacity:.76;max-width:82ch}
+
+.dock{position:fixed;bottom:0;left:0;right:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+ background:rgba(234,246,248,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.dock .btn{flex:1}
+.concept{position:fixed;top:74px;right:14px;z-index:40;background:var(--deep);color:#fff;border-radius:11px;padding:9px 13px;
+ font-size:11px;font-weight:700;letter-spacing:.02em;max-width:250px;line-height:1.45;box-shadow:0 8px 22px rgba(7,34,47,.32)}
+.concept b{color:var(--aqua)}
+
+@media(max-width:900px){
+ .two,.svc{grid-template-columns:1fr}
+ .facts{grid-template-columns:repeat(2,1fr)}
+ .gal,.quotes{grid-template-columns:1fr 1fr}
+ .gal figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+ .nlinks{display:none}
+ .dock{display:flex}
+ body{padding-bottom:70px}
+ .concept{position:static;margin:0;padding:11px 20px;font-size:11.5px;max-width:none;border-radius:0;box-shadow:none}
+ header{position:relative}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="concept"><b>Proposta de redesign</b>, feita por Rafael. Seu site atual continua no ar — esta página mostra um formato alternativo, com fotos do seu Instagram.</div>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">Sotto <i>Mare</i></div>
+      <div class="nlinks">
+        <a href="#servicos">Mergulho</a>
+        <a href="#fotos">Fundo do mar</a>
+        <a href="#escola">A casa</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <a class="btn sm" href="https://wa.me/5524992216860">Reservar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="hero-bg"><img src="img/ago08.jpg" alt="Mergulhador ao lado de uma arraiá no fundo do mar de Angra dos Reis, foto publicada no Instagram @sottomare_mergulho" loading="eager"></div>
+    <div class="wrap">
+      <div class="hero-in">
+        <span class="kick">Dive Center RAID · Ponta Leste · desde 2000</span>
+        <h1>Debaixo d'água,<br><span class="italic">a cidade some.</span></h1>
+        <div class="stars"><s>★★★★★</s> 5,0 · 42 avaliações no Google</div>
+        <p class="lead">Batismo de mergulho com fotos inclusas, curso do básico ao Dive Master e saídas para naufrágio e recife em Angra dos Reis. Embarcação própria, instrutor ao seu lado, e turma que não precisa fechar para você começar.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://wa.me/5524992216860">Reservar pelo WhatsApp</a>
+          <a class="btn ghost" href="#servicos">Ver o que tem lá embaixo</a>
+        </div>
+      </div>
+    </div>
+    <div class="credit">foto real publicada em @sottomare_mergulho</div>
+  </div>
+
+  <div class="facts">
+    <div class="fact"><b>5,0 ★</b><span>42 avaliações no Google</span></div>
+    <div class="fact"><b>26 anos</b><span>de dive center em Angra</span></div>
+    <div class="fact"><b>RAID + SSI</b><span>certificação internacional</span></div>
+    <div class="fact"><b>8.648</b><span>seguidores no Instagram</span></div>
+  </div>
+
+  <section id="servicos" style="border-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kick">O que a gente faz</span>
+        <h2 style="margin-top:12px">Quatro formas de <span class="italic">descer</span></h2>
+        <p>Serviços e valores copiados do que vocês já publicam no sottomare.com.br. Se algum mudou, me avisa que eu ajusto aqui antes de você decidir qualquer coisa.</p>
+      </div>
+      <div class="svc">
+        <div class="card dark">
+          <span class="kick">Pra quem nunca mergulhou</span>
+          <h3>Batismo de mergulho</h3>
+          <p class="desc">Deixe tudo por conta do instrutor. Você relaxa e explora o mundo subaquático pela primeira vez, com respiração assistida e acompanhamento do começo ao fim.</p>
+          <ul class="dots">
+            <li>Fotos do mergulho já inclusas no valor</li>
+            <li>Equipamento completo fornecido pelo center</li>
+            <li>Sem experiência anterior e sem saber nadar bem</li>
+          </ul>
+          <div class="price">R$ 420 <em>por pessoa, com fotos</em></div>
+        </div>
+        <div class="card">
+          <span class="kick">Pra quem quer ser mergulhador</span>
+          <h3>Curso de mergulho</h3>
+          <p class="desc">Da certificação básica ao Dive Master. Início imediato — não é preciso esperar fechar turma.</p>
+          <ul class="dots">
+            <li>Embarcação própria: mais conforto e flexibilidade na saída</li>
+            <li>Certificação internacional reconhecida no mundo todo</li>
+            <li>Instrutores qualificados e atenciosos</li>
+          </ul>
+          <div class="price">R$ 2.400 <em>investimento total</em></div>
+        </div>
+        <div class="card">
+          <span class="kick">Pra quem já é certificado</span>
+          <h3>Mergulho credenciado</h3>
+          <p class="desc">Saídas para naufrágios, recifes e vida marinha. Angra tem um dos maiores conjuntos de naufrágio da costa, e é isso que traz mergulhador de fora.</p>
+          <ul class="dots">
+            <li>Pontos com profundidades variadas</li>
+            <li>Equipamento bem mantido, foco em segurança</li>
+          </ul>
+          <div class="price">sob consulta <em>por saída</em></div>
+        </div>
+        <div class="card">
+          <span class="kick">Pra quem quer mais de um dia</span>
+          <h3>Viagens de mergulho</h3>
+          <p class="desc">Saídas organizadas para os melhores pontos da Costa Verde e de Ilha Grande, com logística resolvida.</p>
+          <ul class="dots">
+            <li>Roteiro, embarque e mergulhos organizados pelo center</li>
+            <li>Aberto para cliente antigo e para quem chega de fora</li>
+          </ul>
+          <div class="price">sob consulta <em>por roteiro</em></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fotos" style="background:var(--deep);color:#fff;border-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kick" style="color:var(--aqua)">O fundo do mar de Angra</span>
+        <h2 style="margin-top:12px;color:#fff">Estas fotos são <span class="italic">reais</span></h2>
+        <p style="color:rgba(234,246,248,.78)">As três imagens abaixo saíram do seu perfil @sottomare_mergulho. É esse material que deveria estar no topo da página. Quem escolhe dive center compara vida marinha verdadeira, e vocês têm — arraiá, golfinho, lula, naufrágio.</p>
+      </div>
+      <div class="gal">
+        <figure><img src="img/ago08.jpg" alt="Mergulhador fotografando uma arraiá no fundo do mar" loading="lazy"><figcaption>Arraiá no fundo · @sottomare_mergulho</figcaption></figure>
+        <figure><img src="img/nov02.jpg" alt="Golfinhos na superfície vistos do barco, em Angra dos Reis" loading="lazy"><figcaption>Encontro com golfinhos · 02/11</figcaption></figure>
+        <figure><img src="img/capa.jpg" alt="Lulas sobre as pedras em mergulho em Angra dos Reis" loading="lazy"><figcaption>Lulas sobre a pedra</figcaption></figure>
+      </div>
+      <div class="ages">
+        <span class="tag" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3)">335 publicações no Instagram</span>
+        <span class="tag" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3)">destaques: Batismo · Viagens</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="escola">
+    <div class="wrap">
+      <div class="two">
+        <div>
+          <span class="kick">A casa</span>
+          <h2 style="margin-top:12px">Vinte e seis anos no mesmo ponto</h2>
+          <p class="lead">Um dive center que atravessa 26 anos em Angra não é sorte: é segurança repetida. Esse é o argumento mais forte que vocês têm, e hoje ele aparece pouco na página.</p>
+          <ul class="check">
+            <li>Dive Center RAID registrado (código DCBR23-111-567) e afiliação SSI</li>
+            <li>Embarcação própria — a saída não depende de terceiros</li>
+            <li>Curso com início imediato, sem esperar fechar turma</li>
+            <li>Nota 5,0 no Google com 42 avaliações</li>
+            <li>Ponta Leste, na Estrada do Contorno, perto do centro de Angra</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="kick">Reserva</span>
+          <h3 style="margin-top:8px">Chama no WhatsApp</h3>
+          <p class="desc">Um botão só, fixo na tela no celular. A dúvida de quem nunca mergulhou é sempre a mesma — "e se eu não conseguir?" — e é resposta humana que resolve isso, não formulário.</p>
+          <div class="price" style="font-size:24px">(24) 99221-6860 <em>WhatsApp direto</em></div>
+          <div style="margin-top:18px"><a class="btn" href="https://wa.me/5524992216860">Reservar agora</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kick">Quem já desceu</span>
+        <h2 style="margin-top:12px">Depoimentos reais</h2>
+        <p>Os três que já estão publicados no seu site, com os nomes que você já colocou lá. Não inventei nenhum.</p>
+      </div>
+      <div class="quotes">
+        <div class="q"><p>"Uma experiência inesquecível! Me senti super segura durante o curso e os mergulhos foram incríveis."</p><cite>Fernanda Souza</cite><span class="src">publicado em sottomare.com.br</span></div>
+        <div class="q"><p>"Excelente dive center, com estrutura impecável e instrutores altamente qualificados. Sempre com foco em segurança, equipamentos bem mantidos e um atendimento diferenciado. Uma referência na região!"</p><cite>Eduardo Dória</cite><span class="src">publicado em sottomare.com.br</span></div>
+        <div class="q"><p>"Comecei sozinha e fui super bem acolhida. Os instrutores são pacientes e muito profissionais."</p><cite>Ana Carolina</cite><span class="src">publicado em sottomare.com.br</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="auditoria" style="border-top:0">
+    <div class="wrap">
+      <div class="audit">
+        <h3>O que encontrei olhando o código do seu site atual</h3>
+        <ul>
+          <li><b>Cinco imagens não carregam.</b> O endereço delas ainda é <code>http://sottomare.local/wp-content/uploads/…</code> — caminho de computador local que nunca virou domínio. Quem abre a página vê o vazio no lugar da foto.</li>
+          <li><b>As fotos de mergulho do site são geradas por IA.</b> Os arquivos se chamam <code>ChatGPT-Image-24-de-jul…png</code>. Suas fotos reais — a arraiá, os golfinhos, as lulas — estão no Instagram, e são melhores que qualquer ilustração.</li>
+          <li><b>A home não tem título principal</b> (<code>&lt;h1&gt;</code> vazio), não tem <b>descrição</b> e não tem <b>imagem de compartilhamento</b>. É por isso que quando alguém manda seu link no WhatsApp, ele chega sem foto e sem texto.</li>
+          <li><b>Sete endereços ainda em <code>http://</code></b> dentro de uma página que roda em <code>https://</code>. O navegador avisa conteúdo misto.</li>
+          <li><b>O rodapé diz "© 2000".</b> Detalhe pequeno, mas 26 anos de operação é argumento — vale escrever "desde 2000".</li>
+        </ul>
+        <p>Nada disso é crítica ao seu trabalho: é o que sobra de uma migração de WordPress. São cinco correções, e eu faço todas. Esta página existe para você ver o formato depois delas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <div class="wrap">
+      <span class="kick">Onde a gente embarca</span>
+      <h2 style="margin-top:12px">Avenida Antônio Bertholdo da Silva Jordão, 6630<br>Ponta Leste · Angra dos Reis — RJ</h2>
+      <p class="lead">CEP 23916-790, na Estrada do Contorno. Saídas de barco a partir do píer do center.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://wa.me/5524992216860">Reservar pelo WhatsApp</a>
+        <a class="btn ghost" style="color:var(--ink);border-color:var(--ink)" href="https://www.google.com/maps/search/?api=1&query=Sotto+Mare+Centro+de+Mergulho+Angra+dos+Reis">Ver rota no Google Maps</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h3>Sotto Mare</h3>
+        <p>Centro de mergulho · Dive Center RAID e SSI.<br>Ponta Leste — Angra dos Reis, RJ. Desde 2000.</p>
+        <p style="margin-top:14px">
+          <a href="https://www.instagram.com/sottomare_mergulho/">Instagram</a> ·
+          <a href="https://wa.me/5524992216860">WhatsApp</a> ·
+          <a href="mailto:contato@sottomare.com.br">E-mail</a> ·
+          <a href="https://sottomare.com.br">Site atual</a>
+        </p>
+      </div>
+      <div class="fmap">
+        <iframe title="Mapa — Sotto Mare, Ponta Leste" src="https://www.google.com/maps?q=Avenida+Ant%C3%B4nio+Bertholdo+da+Silva+Jord%C3%A3o,+6630,+Ponta+Leste,+Angra+dos+Reis,+RJ&output=embed" loading="lazy"></iframe>
+      </div>
+    </div>
+    <div class="legal">
+      Proposta de redesign criada por Rafael. <b>Não é o site oficial da Sotto Mare</b> e não representa a empresa; o site oficial é
+      sottomare.com.br e continua no ar. Esta página não coleta dado algum de visitante. Serviços, valores e depoimentos foram
+      reproduzidos do site oficial; as três fotos de mergulho e o número de seguidores vêm do perfil público @sottomare_mergulho;
+      a afiliação RAID e o código do dive center vêm da listagem pública da DIVE RAID Brasil. Material de exemplo de formato:
+      se a empresa pedir a remoção de qualquer imagem, texto ou desta página inteira, ela sai no mesmo dia.
+    </div>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="btn" href="https://wa.me/5524992216860">Reservar</a>
+  <a class="btn ghost" style="color:var(--deep);border-color:var(--deep)" href="#servicos">Mergulho</a>
+</div>
+
+</body>
+</html>
