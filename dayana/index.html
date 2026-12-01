@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BeautySalon","name":"Dayana Oliveira Beauty Studio","description":"Salão de beleza e escola de formação profissional em Angra dos Reis","image":"img/hair.jpg","address":{"@type":"PostalAddress","streetAddress":"R. Rio das Ostras, 38 - Vila Nova","addressLocality":"Angra dos Reis","addressRegion":"RJ","postalCode":"23934-650","addressCountry":"BR"},"telephone":"+55 24 98881-7033","priceRange":"R$ 40 - R$ 250","openingHours":"Mo-Sa 09:00-18:00"}
+{"@context":"https://schema.org","@type":"BeautySalon","name":"Dayana Oliveira Beauty Studio","description":"Salão de beleza e escola de formação profissional em Angra dos Reis","image":"img/hair.jpg","address":{"@type":"PostalAddress","streetAddress":"R. Rio das Ostras, 38 - Vila Nova","addressLocality":"Angra dos Reis","addressRegion":"RJ","postalCode":"23934-650","addressCountry":"BR"},"telephone":"+55 24 98881-7033","priceRange":"R$ 40 - R$ 250","openingHours":"Tu-Sa 09:00-18:00"}
 </script>
 <style>
 :root{--cream:#fbf6f0;--cream2:#f3e9e0;--ink:#2a1f24;--muted:#8b7a80;--plum:#4a2436;--rose:#a4556a;--gold:#b08d63;--line:rgba(42,31,36,.13);--radius:16px;--max:1200px;--sans:"Jost",system-ui,sans-serif;--serif:"Cormorant Garamond",Georgia,serif}
@@ -27,6 +27,10 @@ h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.02;letter-spacin
 .kicker::before{content:"";width:30px;height:1px;background:var(--gold)}
 /* header */
 .site-header{position:fixed;inset:0 0 auto 0;z-index:60;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.concept-tag{position:fixed;top:74px;right:16px;z-index:58;background:#4a2436;color:#fbf6f0;font-size:.66rem;line-height:1.45;
+ letter-spacing:.04em;padding:9px 13px;border-radius:12px;max-width:236px;box-shadow:0 8px 24px rgba(74,36,54,.28)}
+.concept-tag b{color:#e0b483}
+@media(max-width:760px){.concept-tag{top:62px;right:10px;left:10px;max-width:none;font-size:.62rem}}
 .site-header.scrolled{background:rgba(251,246,240,.94);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
 .nav{max-width:var(--max);margin:0 auto;padding:18px 26px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;flex-direction:column;line-height:1.05}
@@ -198,6 +202,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.02;letter-spacin
 </head>
 <body>
 
+<div class="concept-tag"><b>Página-conceito</b>, feita por Rafael. Não é o site oficial do estúdio: fotos são de banco de imagem, valores e depoimentos são de exemplo.</div>
+
 <header class="site-header" id="header">
   <nav class="nav" aria-label="Principal">
     <a class="brand" href="#top" aria-label="Dayana Oliveira Beauty Studio, inicio">
@@ -346,7 +352,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.02;letter-spacin
         <li><span class="label">WhatsApp</span><span class="value"><a href="https://wa.me/5524988817033?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">(24) 98881-7033</a></span></li>
       </ul>
       <table class="hours"><tbody>
-        <tr><td>Segunda a sexta</td><td>9h — 18h</td></tr>
+        <tr><td>Segunda</td><td>Fechado</td></tr>
+        <tr><td>Terça a sexta</td><td>9h — 18h</td></tr>
         <tr><td>Sábado</td><td>9h — 18h</td></tr>
         <tr><td>Domingo</td><td>Fechado</td></tr>
       </tbody></table>
