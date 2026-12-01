@@ -104,6 +104,11 @@ ul.dots li:before{content:"";position:absolute;left:2px;top:15px;width:7px;heigh
 .audit li:before{content:"!";position:absolute;left:0;top:12px;width:19px;height:19px;border-radius:50%;background:var(--deep);color:var(--aqua);font-weight:700;font-size:12px;display:grid;place-items:center}
 .audit code{background:rgba(7,34,47,.08);padding:2px 6px;border-radius:5px;font-size:12.5px;word-break:break-all}
 .audit p{font-size:14px;color:var(--mut);margin:14px 0 0}
+.before{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0}
+.before figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.before img{width:100%;display:block}
+.before figcaption{padding:11px 14px;font-size:12px;color:var(--mut);border-top:1px solid var(--line)}
+.before b{color:var(--deep);display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
 
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,50px);align-items:center}
 ul.check{list-style:none;padding:0;margin:14px 0 0}
@@ -302,15 +307,28 @@ footer a{color:var(--foam);text-decoration-thickness:1px;text-underline-offset:3
   <section id="auditoria" style="border-top:0">
     <div class="wrap">
       <div class="audit">
-        <h3>O que encontrei olhando o código do seu site atual</h3>
+        <h3>O que encontrei no ar, hoje, no site de vocês</h3>
+        <p style="margin:0 0 6px">Abri o sottomare.com.br num Chrome normal, esperei a página carregar inteira e medi cada imagem. Nada aqui é opinião: são coisas que aparecem na tela de quem visita.</p>
+        <div class="before">
+          <figure>
+            <img src="img/antes-capa.jpg" alt="Capa do site sottomare.com.br mostrando uma tartaruga-marinha com um mergulhador, imagem gerada por inteligência artificial">
+            <figcaption><b>A primeira coisa que o visitante vê</b>Tartaruga com mergulhador fundido no casco. O arquivo no servidor se chama <code>ChatGPT-Image-12-de-jun.-de-2025-…png</code>.</figcaption>
+          </figure>
+          <figure>
+            <img src="img/antes-servicos.jpg" alt="Linha de serviços do site sottomare.com.br com três ícones ausentes, aparecendo como espaço em branco">
+            <figcaption><b>Linha de serviços</b>Só o ícone do meio carregou. Batismo, Mergulho Credenciado e Viagens ficam com o espaço vazio.</figcaption>
+          </figure>
+        </div>
         <ul>
-          <li><b>Cinco imagens não carregam.</b> O endereço delas ainda é <code>http://sottomare.local/wp-content/uploads/…</code> — caminho de computador local que nunca virou domínio. Quem abre a página vê o vazio no lugar da foto.</li>
-          <li><b>As fotos de mergulho do site são geradas por IA.</b> Os arquivos se chamam <code>ChatGPT-Image-24-de-jul…png</code>. Suas fotos reais — a arraiá, os golfinhos, as lulas — estão no Instagram, e são melhores que qualquer ilustração.</li>
-          <li><b>A home não tem título principal</b> (<code>&lt;h1&gt;</code> vazio), não tem <b>descrição</b> e não tem <b>imagem de compartilhamento</b>. É por isso que quando alguém manda seu link no WhatsApp, ele chega sem foto e sem texto.</li>
-          <li><b>Sete endereços ainda em <code>http://</code></b> dentro de uma página que roda em <code>https://</code>. O navegador avisa conteúdo misto.</li>
-          <li><b>O rodapé diz "© 2000".</b> Detalhe pequeno, mas 26 anos de operação é argumento — vale escrever "desde 2000".</li>
+          <li><b>Cinco imagens não carregam</b> — três ícones da linha de serviços e duas fotos de conteúdo. O endereço delas no HTML ainda é <code>http://sottomare.local/wp-content/uploads/…</code>: nome de computador local, sobra de migração. No painel do WordPress vocês veem as fotos normalmente, porque lá o caminho antigo ainda funciona. É por isso que ninguém percebeu.</li>
+          <li><b>A capa do site é imagem de IA.</b> Três arquivos <code>ChatGPT-Image-…</code> estão no ar, e o principal é o fundo do primeiro bloco. Vocês têm foto real de arraiá, golfinho e lula no Instagram — material melhor que qualquer ilustração.</li>
+          <li><b>O site pede o Font Awesome com assinatura inválida.</b> O navegador bloqueia o arquivo e registra erro no console. Todo ícone que dependa dele simplesmente não aparece.</li>
+          <li><b>A home não tem &lt;h1&gt;.</b> O título "Descubra o mundo submerso…" sai como <code>&lt;h2&gt;</code>, e o Google lê zero títulos principais. O nome da aba é "Mergulho em Angra" — sem "Sotto Mare".</li>
+          <li><b>Sem meta description e sem imagem de compartilhamento.</b> É por isso que, quando alguém repassa o link de vocês no WhatsApp, ele chega sem foto e sem texto.</li>
+          <li><b>Os ícones de WhatsApp, Instagram, Facebook e TripAdvisor vêm de um CDN de terceiros</b> (<code>cdn.jsdelivr.net</code>). Se o caminho lá mudar, os botões somem do seu rodapé.</li>
+          <li><b>O rodapé diz "© 2000".</b> Pequeno, mas 26 anos de operação é argumento — vale escrever "desde 2000".</li>
         </ul>
-        <p>Nada disso é crítica ao seu trabalho: é o que sobra de uma migração de WordPress. São cinco correções, e eu faço todas. Esta página existe para você ver o formato depois delas.</p>
+        <p>Nada disso é crítica ao trabalho de vocês: é o que sobra de uma migração de WordPress feita às pressas. São correções pontuais, e eu faço todas no site que já existe — sem trocar de plataforma e sem perder o que está bom.</p>
       </div>
     </div>
   </section>
