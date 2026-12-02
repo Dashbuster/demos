@@ -72,12 +72,14 @@ h1{font:800 clamp(34px,6.6vw,58px)/1.03 var(--display);letter-spacing:-.032em;ma
 
 /* ===== foto / bloco de marca ===== */
 .fotoPilha{position:relative;margin:0}
-.fotoPilha img{display:block;width:100%;height:clamp(300px,58vw,460px);object-fit:cover;object-position:center 26%;
+/* 4:5 e a proporcao real do post do IG: forca a caixa na mesma proporcao para
+   nada ser cortado. Com altura fixa em caixa larga, retrato saia com o meio do
+   rosto (o queixo do Studioral). */
+.fotoPilha img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;
  border-radius:22px;border:1px solid rgba(255,255,255,.18);box-shadow:0 34px 70px -28px rgba(0,0,0,.75)}
-.fotoPilha .sec{position:absolute;width:44%;height:44%;right:-6%;bottom:-9%;display:none;
- border:1px solid rgba(255,255,255,.28);border-radius:16px;object-fit:cover;object-position:center 30%}
-@media(min-width:900px){.fotoPilha.duas img.principal{height:clamp(300px,38vw,420px)}
- .fotoPilha.duas .sec{display:block}}
+.fotoPilha .sec{display:none}
+@media(min-width:900px){.fotoPilha img{max-height:70vh}}
+@media(max-width:899px){.fotoPilha{max-width:440px;margin-inline:auto}}
 .marca{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;
  background:linear-gradient(150deg,color-mix(in srgb,var(--a) 82%,#000 0%) 0%,color-mix(in srgb,var(--a) 26%,#0c0b10) 80%);
  border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;
@@ -127,6 +129,7 @@ h2{font:800 clamp(24px,3.6vw,34px)/1.15 var(--display);letter-spacing:-.028em;ma
 
 /* galeria */
 .galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:13px}
+.galeria.unica{grid-template-columns:minmax(0,300px)}
 .galeria figure{margin:0;position:relative;border-radius:16px;overflow:hidden;background:#fff;
  border:1px solid var(--lin);box-shadow:var(--sombra)}
 .galeria img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 22%}
@@ -187,7 +190,7 @@ footer code{background:var(--nuvem);padding:1px 5px;border-radius:4px;font-size:
             Agendar pelo WhatsApp</a>
         </div>
       </div>
-<figure class="fotoPilha duas"><img class="principal" src="img/ig1.jpg" alt="IDEALL CONNECT — Assistência técnica / telefonia" width="480" height="430"><img class="sec" src="img/ig2.jpg" alt="" width="220" height="190" loading="lazy"></figure>    </div>
+<figure class="fotoPilha"><img class="principal" src="img/ig1.jpg" alt="IDEALL CONNECT — Assistência técnica / telefonia" width="480" height="600"></figure>    </div>
   </div>
 </header>
 
