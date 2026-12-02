@@ -32,6 +32,11 @@ section{padding:40px 0;border-bottom:1px solid var(--lin)}
 h2{font:600 clamp(20px,3.6vw,25px)/1.25 Georgia,serif;letter-spacing:-.012em;margin:0 0 6px}
 .lead{color:var(--mut);font-size:14.5px;margin:0 0 22px}
 .g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:12px}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px}
+.galeria figure{margin:0;border:1px solid var(--lin);border-radius:12px;overflow:hidden;background:#fff}
+.galeria img{display:block;width:100%;height:230px;object-fit:cover}
+.galeria figcaption{font-size:11px;color:var(--mut);padding:7px 10px;line-height:1.35}
+.cred{font-size:12.5px;color:var(--mut);background:var(--ab);border-left:3px solid var(--a);padding:10px 13px;border-radius:0 8px 8px 0;margin:0 0 18px}
 .slot{border:1.5px dashed #cfcdbc;border-radius:12px;background:#fff;padding:16px;min-height:104px;
  display:flex;flex-direction:column;justify-content:space-between;gap:9px}
 .slot .ic{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--a)}
@@ -57,6 +62,11 @@ footer b{color:var(--mut);font-weight:600}
   <h1>JV Estética Automotiva</h1>
   <p class="cidade">Angra dos Reis, RJ · 01/12/2026</p>
 </header>
+<section class="wrap">
+  <h2>Fotos que já estão no Instagram de vocês</h2>
+  <p class="cred">Colhidas do perfil público <b>@jvesteticangra</b> em 02/12/2026, sem edição. Se alguma não representa o serviço como você quer mostrar, me avisa que eu tiro na hora.</p>
+  <div class="galeria"><figure><img src="img/ig1.jpg" alt="JV Estética Automotiva — serviço publicado no perfil de vocês" loading="lazy" width="480" height="230"><figcaption>serviço publicado no perfil de vocês</figcaption></figure><figure><img src="img/ig2.jpg" alt="JV Estética Automotiva — serviço publicado no perfil de vocês" loading="lazy" width="480" height="230"><figcaption>serviço publicado no perfil de vocês</figcaption></figure></div>
+</section>
 
 <section class="wrap">
   <h2>O que a ficha do Google já diz sobre vocês</h2>
@@ -67,7 +77,7 @@ footer b{color:var(--mut);font-weight:600}
 <section class="wrap">
   <h2>O que falta — e por que a página ainda não é sua</h2>
   <p class="lead">Um site não é enfeite: é onde mora o que o cliente precisa saber antes de te chamar. Esses espaços estão vazios porque eu não invento dado seu.</p>
-  <div class="g4"><div class="slot"><span class="ic">Foto</span><p class="p">antes e depois do polimento</p><span class="fila">aguardando confirmacão do dono</span></div><div class="slot"><span class="ic">Foto</span><p class="p">a vaga onde o carro entra</p><span class="fila">aguardando confirmacão do dono</span></div><div class="slot"><span class="ic">Foto</span><p class="p">detalhe do acabamento</p><span class="fila">aguardando confirmacão do dono</span></div><div class="slot"><span class="ic">Preço</span><p class="p">valor dos serviços mais pedidos</p><span class="fila">aguardando confirmacão do dono</span></div><div class="slot"><span class="ic">Endereço</span><p class="p">rua, número e horário de funcionamento</p><span class="fila">aguardando confirmacão do dono</span></div><div class="slot"><span class="ic">Depoimento</span><p class="p">frase de quem já é cliente — só com autorização</p><span class="fila">aguardando confirmacão do dono</span></div></div>
+  <div class="g4"><div class="slot"><span class="ic">Preço</span><p class="p">valor dos serviços mais pedidos</p><span class="fila">aguardando confirmacão do dono</span></div><div class="slot"><span class="ic">Endereço</span><p class="p">rua, número e horário de funcionamento</p><span class="fila">aguardando confirmacão do dono</span></div><div class="slot"><span class="ic">Depoimento</span><p class="p">frase de quem já é cliente — só com autorização</p><span class="fila">aguardando confirmacão do dono</span></div></div>
 </section>
 
 <section class="wrap">
@@ -93,8 +103,8 @@ footer b{color:var(--mut);font-weight:600}
 
 <footer class="wrap">
   <b>Procedência desta página.</b> Nome, categoria, nota, quantidade de avaliações e telefone foram lidos da ficha pública do
-  Google Maps em 01/12/2026. Onde a ficha não trazia o dado, o espaço aparece acima como vaga a preencher — não como conteúdo.
-  Não há foto de banco de imagem, depoimento, preço, horário ou endereço nesta página, porque nada disso foi confirmado por você.
+  Google Maps em 01/12/2026. As 2 fotos vieram do perfil público @jvesteticangra, colhidas em 02/12/2026, sem edição.
+  Onde a ficha não trazia o dado, o espaço aparece acima como vaga a preencher — não como conteúdo.
   <br><br>
   <b>Estado.</b> Página de conceito, hospedada em subdiretório de teste, marcada <code>noindex</code>: não aparece no Google e não
   concorre com nada que você já tenha no ar. Publicada por Rafael — negócios locais, Costa Verde do Rio de Janeiro.
