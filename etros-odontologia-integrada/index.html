@@ -40,6 +40,16 @@ a{color:inherit}
 .aviso b{font-weight:700;color:#4b4944}
 
 /* ===== HERO ===== */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(9px);border-bottom:1px solid var(--lin)}
+.navIn{display:flex;align-items:center;gap:16px;max-width:1120px;margin-inline:auto;padding:11px clamp(18px,4vw,40px)}
+.navMarca{font-weight:800;letter-spacing:-.02em;color:var(--tinta);text-decoration:none;font-size:15.5px;max-width:42%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.navLinks{display:flex;gap:19px;list-style:none;margin:0;padding:0;font-size:13.5px}
+.navLinks a{color:var(--mut);text-decoration:none;font-weight:600}.navLinks a:hover{color:var(--a)}
+.navCta{margin-left:auto;background:var(--a);color:var(--aink);text-decoration:none;font-weight:700;font-size:13px;padding:8px 15px;border-radius:999px;white-space:nowrap}
+body.escuro .nav{background:rgba(9,9,13,.86);border-color:rgba(255,255,255,.11)}
+body.escuro .navMarca{color:#fff}
+body.escuro .navLinks a{color:#a9a5b1}
+@media(max-width:600px){.navLinks{display:none}.navCta{margin-left:auto}}
 .hero{position:relative;overflow:hidden;background:var(--tinta);color:#fff;
  padding:clamp(30px,5vw,54px) 0 clamp(46px,7vw,76px)}
 .hero::before{content:"";position:absolute;inset:-45% -12% auto -12%;height:160%;
@@ -186,15 +196,39 @@ footer code{background:var(--nuvem);padding:1px 5px;border-radius:4px;font-size:
 .no-js .rv,.rv.vis{opacity:1}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1}.svc,.btn{transition:none}}
 :focus-visible{outline:2.5px solid var(--a);outline-offset:3px;border-radius:8px}
+
+body.skin-clinico{--r:22px;--sombra:0 1px 2px rgba(16,40,60,.05),0 10px 26px -18px rgba(16,40,60,.16)}
+.skin-clinico .hero{background:linear-gradient(180deg,#fff 0%,var(--nuvem) 100%);color:var(--tinta);
+ padding-block:clamp(44px,7vw,78px);border-bottom:1px solid var(--lin)}
+.skin-clinico h1{font-weight:800;letter-spacing:-.035em;font-size:clamp(34px,6.2vw,60px);line-height:1.04;color:var(--tinta)}
+.skin-clinico .eyebrow{color:var(--a);letter-spacing:.2em;font-weight:700}
+.skin-clinico .chip{background:#fff;border-color:var(--lin);color:var(--tinta);font-weight:600}
+.skin-clinico .badge.star{background:#fff;border-color:color-mix(in srgb,var(--a) 34%,var(--lin));color:var(--tinta)}
+.skin-clinico .btn.ghost{border-color:var(--lin);color:var(--tinta);background:#fff}
+.skin-clinico h2{font-weight:800;letter-spacing:-.03em}
+.skin-clinico .secHead{border:0}
+.skin-clinico .svc{border:1px solid var(--lin);border-radius:18px;box-shadow:var(--sombra)}
+.skin-clinico .svc .ic{border-radius:14px}
+.skin-clinico .grid{gap:12px}
+.skin-clinico .passos{gap:12px}
+.skin-clinico .passo{background:#fff;border-radius:18px;border:1px solid var(--lin)}
+.skin-clinico .faq details{border-radius:16px;background:#fff}
+.skin-clinico .c{border-radius:18px}
 </style>
 </head>
-<body>
+<body class="skin-clinico">
 <div class="aviso"><b>Site de demonstração</b> — modelo ainda não publicado. Informações: ficha pública do Google Maps, fotos: Instagram @etrosodontologia; serviços e dúvidas: sugestões para este modelo.</div>
 
-<header class="hero">
+<nav class="nav"><div class="navIn">
+    <a class="navMarca" href="#top">Etros Odontologia Integrada</a>
+    <ul class="navLinks"><li><a href="#servicos">Atendimentos</a></li><li><a href="#passos">Seu atendimento</a></li><li><a href="#contato">Agende</a></li></ul>
+    <a class="navCta" href="https://wa.me/5524999974029?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">Agendar</a>
+</div></nav>
+
+<header class="hero hero-split" id="top">
   <div class="wrap">
     <div class="heroGrid hasFoto">
-      <div>
+      <div class="heroCore">
         <span class="eyebrow">Odontologia integrada</span>
         <h1>Etros Odontologia Integrada</h1><p class="meta">Centro, Angra dos Reis – RJ</p>
         <ul class="chips"><li class="chip">Avaliação e plano de tratamento</li><li class="chip">Limpeza (profilaxia)</li><li class="chip">Restauração (obturação)</li><li class="chip">Clareamento</li><li class="chip">Extração simples</li></ul>
@@ -203,36 +237,40 @@ footer code{background:var(--nuvem);padding:1px 5px;border-radius:4px;font-size:
         <div class="heroAcoes">
           <a class="btn" href="https://wa.me/5524999974029?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.6-6.1c-.3-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.6.1a6.6 6.6 0 01-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3A2.8 2.8 0 006.4 11a5.7 5.7 0 003 3.9c1.4.6 2 .7 2.6.6a2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg>
-            Agendar pelo WhatsApp</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=R.%20Hon%C3%B3rio%20Lima%2C%20184%20-%20Centro%2C%20Angra%20dos%20Reis%20-%20RJ%2C%2023900-211%2C%20Angra%20dos%20Reis%20-%20RJ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 10-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>Como chegar</a>
+            Agendar horário</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=R.%20Hon%C3%B3rio%20Lima%2C%20184%20-%20Centro%2C%20Angra%20dos%20Reis%20-%20RJ%2C%2023900-211%2C%20Angra%20dos%20Reis%20-%20RJ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 10-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>Como chegar</a>
         </div>
       </div>
 <figure class="fotoPilha"><img class="principal" src="img/ig1.jpg" alt="Etros Odontologia Integrada — Odontologia integrada" width="480" height="600"></figure>    </div>
   </div>
 </header>
 
-<section class="wrap rv" id="servicos">
-  <div class="secHead"><div><span class="secNum">O que fazemos</span><h2>Serviços</h2><p class="lead">Atendimento em Angra dos Reis.</p></div></div>
-  <div class="grid"><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.4 2.8 2.8L16 9.6"/></svg></span><b>Avaliação e plano de tratamento</b><small>O que precisa, em que ordem e por quê — antes de qualquer procedimento.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 1.8 4.7L18.5 10.5l-4.7 1.8L12 17l-1.8-4.7L5.5 10.5l4.7-1.8L12 4Z"/><path d="M18.6 15.5l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7.7-1.9Z"/></svg></span><b>Limpeza (profilaxia)</b><small>Remoção de tártaro e polimento, com orientação de escovação.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.6" y="3.6" width="12" height="12" rx="2.4"/><path d="M8.4 20.4h9.6a2.4 2.4 0 0 0 2.4-2.4V8.4"/></svg></span><b>Restauração (obturação)</b><small>Cárie pequena e média, na cor do dente.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.4a8.6 8.6 0 0 0 0 17.2c1.3 0 2-.9 2-1.7 0-.9-.6-1.3-.6-2 0-1.4 1.1-2.4 2.5-2.4h1.5a3.4 3.4 0 0 0 3.4-3.4c0-4-3.9-7.3-8.8-7.3Z"/><circle cx="7.8" cy="11" r="1"/><circle cx="11" cy="7.6" r="1"/><circle cx="15.2" cy="8.8" r="1"/></svg></span><b>Clareamento</b><small>Avaliação de sensibilidade e do tipo de mancha antes de começar.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="m15.8 15.8 4.6 4.6"/></svg></span><b>Extração simples</b><small>Inclusive dente de siso, com raio-X e orientação de pós.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 3.6h9.2l4 5.2L12 20.6 3.4 8.8l4-5.2Z"/><path d="M3.4 8.8h17.2M9 3.6 7.4 8.8 12 20.6l4.6-11.8L15 3.6"/></svg></span><b>Prótese e coroa</b><small>Dente que quebrou ou trata de canal precisa de reconstrução.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2"/></svg></span><b>Aparelho ortodôntico</b><small>Avaliação de mordida e alinhamento, com as opções possíveis.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6.2 6.5 6.2 10.4A6.2 6.2 0 0 1 5.8 13.4C5.8 9.5 12 3 12 3Z"/></svg></span><b>Urgência</b><small>Dor, inchaço ou dente quebrado: chame que a gente encaixa.</small></div></div>
-</section>
-<section class="alt rv">
+<section class="alt rv" id="passos">
  <div class="wrap">
  <div class="secHead"><div><span class="secNum">Passo a passo</span><h2>Da avaliação ao tratamento</h2></div></div>
  <div class="passos"><div class="passo"><span class="n">1</span><b>Primeira consulta</b><small>Você conta o incômodo, a boca é examinada e o que é urgente vem primeiro.</small></div><div class="passo"><span class="n">2</span><b>Plano explicado</b><small>O que é preciso agora, o que pode esperar e o que acontece se não fizer.</small></div><div class="passo"><span class="n">3</span><b>Tratamento por etapas</b><small>Nada é feito sem você saber a ordem. O que é de um turno não vira outro sem combinar.</small></div><div class="passo"><span class="n">4</span><b>Manutenção</b><small>Retorno, higiene em casa e o sinal de que é hora de voltar.</small></div></div>
  </div>
 </section>
-<section class="alt rv">
-  <div class="wrap">
-    <div class="secHead"><div><span class="secNum">Do nosso trabalho</span><h2>Galeria</h2></div></div>
-    <div class="galeria unica"><figure><img src="img/ig2.jpg" alt="Etros Odontologia Integrada — Odontologia integrada" loading="lazy" width="480" height="600"></figure></div>
-    <p class="credito">Fotos publicadas no Instagram @etrosodontologia.</p>
-  </div>
+
+<section class="wrap rv" id="servicos">
+ <div class="secHead"><div><span class="secNum">Atendimento de saúde</span><h2>Atendimentos</h2><p class="lead">Atendimento em Angra dos Reis.</p></div></div>
+ <div class="grid"><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="m8.4 12.2 2.6 2.6 4.8-5"/></svg></span><b>Avaliação e plano de tratamento</b><small>O que precisa, em que ordem e por quê — antes de qualquer procedimento.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6.6" cy="7.4" r="2.6"/><circle cx="6.6" cy="16.6" r="2.6"/><path d="M8.9 9.1 19 17.4M8.9 14.9 19 6.6"/></svg></span><b>Limpeza (profilaxia)</b><small>Remoção de tártaro e polimento, com orientação de escovação.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.6" y="3.6" width="12" height="12" rx="2.4"/><path d="M8.4 20.4h9.6a2.4 2.4 0 0 0 2.4-2.4V8.4"/></svg></span><b>Restauração (obturação)</b><small>Cárie pequena e média, na cor do dente.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.4a8.6 8.6 0 0 0 0 17.2c1.3 0 2-.9 2-1.7 0-.9-.6-1.3-.6-2 0-1.4 1.1-2.4 2.5-2.4h1.5a3.4 3.4 0 0 0 3.4-3.4c0-4-3.9-7.3-8.8-7.3Z"/><circle cx="7.8" cy="11" r="1"/><circle cx="11" cy="7.6" r="1"/><circle cx="15.2" cy="8.8" r="1"/></svg></span><b>Clareamento</b><small>Avaliação de sensibilidade e do tipo de mancha antes de começar.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="m15.8 15.8 4.6 4.6"/></svg></span><b>Extração simples</b><small>Inclusive dente de siso, com raio-X e orientação de pós.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.4 3.6h9.2l4 5.2L12 20.6 3.4 8.8l4-5.2Z"/><path d="M3.4 8.8h17.2M9 3.6 7.4 8.8 12 20.6l4.6-11.8L15 3.6"/></svg></span><b>Prótese e coroa</b><small>Dente que quebrou ou trata de canal precisa de reconstrução.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.6"/><path d="M12 8.6V12l2.6 1.6"/><path d="M9 5.4 9.6 2.6h4.8L15 5.4M9 18.6l.6 2.8h4.8l.6-2.8"/></svg></span><b>Aparelho ortodôntico</b><small>Avaliação de mordida e alinhamento, com as opções possíveis.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6.2 6.5 6.2 10.4A6.2 6.2 0 0 1 5.8 13.4C5.8 9.5 12 3 12 3Z"/></svg></span><b>Urgência</b><small>Dor, inchaço ou dente quebrado: chame que a gente encaixa.</small></div></div>
 </section>
+
 <section class="wrap rv" id="faq">
  <div class="secHead"><div><span class="secNum">Dúvidas</span><h2>Perguntas frequentes</h2></div></div>
  <div class="faq"><details><summary>Dá para ver o plano antes de começar?</summary><p>Sim, e é assim que funciona. Você recebe o que precisa ser feito e a ordem, e decide com calma.</p></details><details><summary>Clareamento sensibiliza o dente?</summary><p>Pode, principalmente em quem já tem retração. Por isso a avaliação vem antes, não depois.</p></details><details><summary>Atendem criança?</summary><p>Sim, com abordagem e tempo ajustados. Se precisar de especialista infantil, a gente encaminha.</p></details><details><summary>Estou com dor. Consigo no mesmo dia?</summary><p>Chame no WhatsApp descrevendo a dor. Urgência é encaixada conforme o dia.</p></details><details><summary>Preciso de aparelho? Vale a pena?</summary><p>Depende da mordida, não da moda. Na avaliação você vê as opções e o que cada uma resolve.</p></details></div>
 </section>
+
+<section class="alt rv" id="galeria">
+  <div class="wrap">
+    <div class="secHead"><div><span class="secNum">Do trabalho</span><h2>O espaço</h2></div></div>
+    <div class="galeria unica"><figure><img src="img/ig2.jpg" alt="Etros Odontologia Integrada — Odontologia integrada" loading="lazy" width="480" height="600"></figure></div>
+    <p class="credito">Fotos publicadas no Instagram @etrosodontologia.</p>
+  </div>
+</section>
+
 <section class="wrap rv" id="contato">
-  <div class="secHead"><div><span class="secNum">Fale com a gente</span><h2>Contato</h2><p class="lead">Atendimento pelo WhatsApp — é só chamar.</p></div></div>
+  <div class="secHead"><div><span class="secNum">Fale com a gente</span><h2>Agende</h2><p class="lead">Atendimento pelo WhatsApp — é só chamar.</p></div></div>
   <div class="contato"><div class="c destaque"><span class="k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2Z"/></svg> WhatsApp</span><div class="v"><a href="https://wa.me/5524999974029?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">(24) 99997-4029</a></div><span class="sub"><a href="https://wa.me/5524999974029?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">Chamar agora</a></span></div><div class="c"><span class="k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 10-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> Endereço</span><div class="v">R. Honório Lima, 184 - Centro, Angra dos Reis - RJ, 23900-211</div><span class="sub"><a href="https://www.google.com/maps/search/?api=1&query=R.%20Hon%C3%B3rio%20Lima%2C%20184%20-%20Centro%2C%20Angra%20dos%20Reis%20-%20RJ%2C%2023900-211%2C%20Angra%20dos%20Reis%20-%20RJ" target="_blank" rel="noopener">Ver rota no Google Maps</a></span></div><div class="c"><span class="k"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1"/></svg> Instagram</span><div class="v"><a href="https://www.instagram.com/etrosodontologia/" target="_blank" rel="noopener">@etrosodontologia</a></div></div></div>
 </section>
 
