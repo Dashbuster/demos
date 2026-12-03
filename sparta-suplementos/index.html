@@ -40,6 +40,16 @@ a{color:inherit}
 .aviso b{font-weight:700;color:#4b4944}
 
 /* ===== HERO ===== */
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(9px);border-bottom:1px solid var(--lin)}
+.navIn{display:flex;align-items:center;gap:16px;max-width:1120px;margin-inline:auto;padding:11px clamp(18px,4vw,40px)}
+.navMarca{font-weight:800;letter-spacing:-.02em;color:var(--tinta);text-decoration:none;font-size:15.5px;max-width:42%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.navLinks{display:flex;gap:19px;list-style:none;margin:0;padding:0;font-size:13.5px}
+.navLinks a{color:var(--mut);text-decoration:none;font-weight:600}.navLinks a:hover{color:var(--a)}
+.navCta{margin-left:auto;background:var(--a);color:var(--aink);text-decoration:none;font-weight:700;font-size:13px;padding:8px 15px;border-radius:999px;white-space:nowrap}
+body.escuro .nav{background:rgba(9,9,13,.86);border-color:rgba(255,255,255,.11)}
+body.escuro .navMarca{color:#fff}
+body.escuro .navLinks a{color:#a9a5b1}
+@media(max-width:600px){.navLinks{display:none}.navCta{margin-left:auto}}
 .hero{position:relative;overflow:hidden;background:var(--tinta);color:#fff;
  padding:clamp(30px,5vw,54px) 0 clamp(46px,7vw,76px)}
 .hero::before{content:"";position:absolute;inset:-45% -12% auto -12%;height:160%;
@@ -186,15 +196,39 @@ footer code{background:var(--nuvem);padding:1px 5px;border-radius:4px;font-size:
 .no-js .rv,.rv.vis{opacity:1}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1}.svc,.btn{transition:none}}
 :focus-visible{outline:2.5px solid var(--a);outline-offset:3px;border-radius:8px}
+
+body.skin-clinico{--r:22px;--sombra:0 1px 2px rgba(16,40,60,.05),0 10px 26px -18px rgba(16,40,60,.16)}
+.skin-clinico .hero{background:linear-gradient(180deg,#fff 0%,var(--nuvem) 100%);color:var(--tinta);
+ padding-block:clamp(44px,7vw,78px);border-bottom:1px solid var(--lin)}
+.skin-clinico h1{font-weight:800;letter-spacing:-.035em;font-size:clamp(34px,6.2vw,60px);line-height:1.04;color:var(--tinta)}
+.skin-clinico .eyebrow{color:var(--a);letter-spacing:.2em;font-weight:700}
+.skin-clinico .chip{background:#fff;border-color:var(--lin);color:var(--tinta);font-weight:600}
+.skin-clinico .badge.star{background:#fff;border-color:color-mix(in srgb,var(--a) 34%,var(--lin));color:var(--tinta)}
+.skin-clinico .btn.ghost{border-color:var(--lin);color:var(--tinta);background:#fff}
+.skin-clinico h2{font-weight:800;letter-spacing:-.03em}
+.skin-clinico .secHead{border:0}
+.skin-clinico .svc{border:1px solid var(--lin);border-radius:18px;box-shadow:var(--sombra)}
+.skin-clinico .svc .ic{border-radius:14px}
+.skin-clinico .grid{gap:12px}
+.skin-clinico .passos{gap:12px}
+.skin-clinico .passo{background:#fff;border-radius:18px;border:1px solid var(--lin)}
+.skin-clinico .faq details{border-radius:16px;background:#fff}
+.skin-clinico .c{border-radius:18px}
 </style>
 </head>
-<body>
+<body class="skin-clinico">
 <div class="aviso"><b>Site de demonstração</b> — modelo ainda não publicado. Informações: ficha pública do Google Maps; serviços e dúvidas: sugestões para este modelo.</div>
 
-<header class="hero">
+<nav class="nav"><div class="navIn">
+    <a class="navMarca" href="#top">Sparta Suplementos</a>
+    <ul class="navLinks"><li><a href="#servicos">Atendimentos</a></li><li><a href="#passos">Seu atendimento</a></li><li><a href="#contato">Agende</a></li></ul>
+    <a class="navCta" href="https://wa.me/5524999495740?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">Agendar</a>
+</div></nav>
+
+<header class="hero hero-split" id="top">
   <div class="wrap">
     <div class="heroGrid semFoto">
-      <div>
+      <div class="heroCore">
         <span class="eyebrow">Loja de Suplementos</span>
         <h1>Sparta Suplementos</h1><p class="meta">Centro, Angra dos Reis – RJ</p>
         <ul class="chips"><li class="chip">Proteínas (whey e concentrado)</li><li class="chip">Creatina</li><li class="chip">Pré e pós-treino</li><li class="chip">Termogênicos</li><li class="chip">Vitaminas e minerais</li></ul>
@@ -202,29 +236,32 @@ footer code{background:var(--nuvem);padding:1px 5px;border-radius:4px;font-size:
         <div class="heroAcoes">
           <a class="btn" href="https://wa.me/5524999495740?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.6-6.1c-.3-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.6.1a6.6 6.6 0 01-3.3-2.9c-.2-.4.2-.4.6-1.2.1-.2 0-.4 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3A2.8 2.8 0 006.4 11a5.7 5.7 0 003 3.9c1.4.6 2 .7 2.6.6a2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.5-.3z"/></svg>
-            Agendar pelo WhatsApp</a>
+            Agendar horário</a>
         </div>
       </div>
 <figure class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg><em>Loja de Suplementos</em></figure>    </div>
   </div>
 </header>
 
-<section class="wrap rv" id="servicos">
-  <div class="secHead"><div><span class="secNum">O que fazemos</span><h2>Serviços</h2><p class="lead">Atendimento em Angra dos Reis.</p></div></div>
-  <div class="grid"><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg></span><b>Proteínas (whey e concentrado)</b><small>Sabor, concentração e o que vai na sua rotina.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg></span><b>Creatina</b><small>Pura, micronizada, com a dosagem escrita na embalagem.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg></span><b>Pré e pós-treino</b><small>Foco, bomba e recuperação, sem fórmula de laboratório.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg></span><b>Termogênicos</b><small>Para quem treina e quer cortar. Não faz o treino sozinho.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg></span><b>Vitaminas e minerais</b><small>Multivitamínico, ômega, magnésio, vitamina D.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg></span><b>Barrinha e snack proteico</b><small>O lanche do meio da tarde, no caminho do trabalho.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg></span><b>Acessórios de treino</b><small>Faixa, munhequeira, garrafa, coqueteleira.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 4c0 5.4-7.5 10-7.5 10Z"/></svg></span><b>Consulta de lote e validade</b><small>Pergunte antes: você recebe a data do lote que está na prateleira.</small></div></div>
-</section>
-<section class="alt rv">
+<section class="alt rv" id="passos">
  <div class="wrap">
  <div class="secHead"><div><span class="secNum">Passo a passo</span><h2>O pote certo, sem comprar no escuro</h2></div></div>
  <div class="passos"><div class="passo"><span class="n">1</span><b>Diga o objetivo</b><small>Ganho, corte ou manutenção — e o que você já come hoje.</small></div><div class="passo"><span class="n">2</span><b>Confira estoque e validade</b><small>O lote em mãos, com a data, antes do pagamento.</small></div><div class="passo"><span class="n">3</span><b>Monte o combo</b><small>Proteína + creatina + pré, no volume que você usa no mês.</small></div><div class="passo"><span class="n">4</span><b>Retira ou recebe</b><small>Na loja ou em casa, combinado na conversa.</small></div></div>
  </div>
 </section>
+
+<section class="wrap rv" id="servicos">
+ <div class="secHead"><div><span class="secNum">Atendimento de saúde</span><h2>Atendimentos</h2><p class="lead">Atendimento em Angra dos Reis.</p></div></div>
+ <div class="grid"><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 10.6h12.8v7.4a2.4 2.4 0 0 1-2.4 2.4H8a2.4 2.4 0 0 1-2.4-2.4v-7.4Z"/><path d="M4.6 7.4h14.8v3.2H4.6z"/></svg></span><b>Proteínas (whey e concentrado)</b><small>Sabor, concentração e o que vai na sua rotina.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.6" y="8.6" width="18.8" height="6.8" rx="1.6"/><path d="M7 8.6v3.2M11 8.6v3.2M15 8.6v3.2M19 8.6v3.2"/></svg></span><b>Creatina</b><small>Pura, micronizada, com a dosagem escrita na embalagem.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.4 2.6 5 13.4h5.2L9.4 21.4 18 10.6h-5.2z"/></svg></span><b>Pré e pós-treino</b><small>Foco, bomba e recuperação, sem fórmula de laboratório.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6s5.4 4.6 5.4 9.6a5.4 5.4 0 0 1-10.8 0c0-2 .8-3.4 1.8-4.6.4 1.4 1.4 2.2 2.4 2.2 1.4 0 2-1.6 1.2-7.2Z"/></svg></span><b>Termogênicos</b><small>Para quem treina e quer cortar. Não faz o treino sozinho.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.7 4.3a5 5 0 1 1 7 7l-7.7 7.7a5 5 0 1 1-7-7l7.7-7.7Z"/><path d="m9.3 8.7 7 7"/></svg></span><b>Vitaminas e minerais</b><small>Multivitamínico, ômega, magnésio, vitamina D.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8.4" width="18" height="7.2" rx="1.6"/><path d="M9 8.4v7.2M15 8.4v7.2"/></svg></span><b>Barrinha e snack proteico</b><small>O lanche do meio da tarde, no caminho do trabalho.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.4v5.2M7 7.4v9.2M17 7.4v9.2M20 9.4v5.2M7 12h10"/></svg></span><b>Acessórios de treino</b><small>Faixa, munhequeira, garrafa, coqueteleira.</small></div><div class="svc"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.4" y="3" width="15.2" height="18" rx="2.4"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><b>Consulta de lote e validade</b><small>Pergunte antes: você recebe a data do lote que está na prateleira.</small></div></div>
+</section>
+
 <section class="wrap rv" id="faq">
  <div class="secHead"><div><span class="secNum">Dúvidas</span><h2>Perguntas frequentes</h2></div></div>
  <div class="faq"><details><summary>Qual suplemento serve para mim?</summary><p>Depende do objetivo e do que você já come. Na conversa isso é respondido com franqueza — a página não receita.</p></details><details><summary>O produto está dentro da validade?</summary><p>Pergunte o lote: você recebe a data do que está na prateleira, não a do catálogo.</p></details><details><summary>Tem para provar antes?</summary><p>Sabor e solubilidade mudam de marca para marca. Peça a amostra ou o sachet antes do pote fechado.</p></details><details><summary>Fazem entrega?</summary><p>Depende do bairro e do dia, confirmado no pedido.</p></details><details><summary>Posso comprar pelo WhatsApp?</summary><p>Pode: fecha por lá, com estoque confirmado antes do pagamento.</p></details></div>
 </section>
+
 <section class="wrap rv" id="contato">
-  <div class="secHead"><div><span class="secNum">Fale com a gente</span><h2>Contato</h2><p class="lead">Atendimento pelo WhatsApp — é só chamar.</p></div></div>
+  <div class="secHead"><div><span class="secNum">Fale com a gente</span><h2>Agende</h2><p class="lead">Atendimento pelo WhatsApp — é só chamar.</p></div></div>
   <div class="contato unica"><div class="c destaque"><span class="k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2Z"/></svg> WhatsApp</span><div class="v"><a href="https://wa.me/5524999495740?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">(24) 99949-5740</a></div><span class="sub"><a href="https://wa.me/5524999495740?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio.">Chamar agora</a></span></div></div>
 </section>
 
